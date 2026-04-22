@@ -1,0 +1,48 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables de entorno (claves de Azure, etc.)
+.env
+.env.*
+!.env.example
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Imágenes de prueba (datos personales)
+validar/
+datos/
+imagenes_prueba.zip
+no_dni.jpg
+
+# Modelos descargados / cache de HuggingFace
+.cache/
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
